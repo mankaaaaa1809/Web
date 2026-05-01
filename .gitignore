@@ -1,0 +1,6 @@
+node_modules/
+chat-history.json
+public/uploads/
+.env
+.DS_Store
+*.log
